@@ -1,0 +1,19 @@
+[project]
+name = "comfyui-soda-prompt-classifier"
+version = "0.1.0"
+description = "Offline keyword-based SFW/NSFW prompt classification for ComfyUI."
+requires-python = ">=3.10"
+dependencies = []
+license = { file = "LICENSE" }
+
+[project.urls]
+Repository = "https://github.com/cOkieeman/ComfyUI-Soda-Prompt-Classifier"
+Documentation = "https://github.com/cOkieeman/ComfyUI-Soda-Prompt-Classifier#readme"
+"Bug Tracker" = "https://github.com/cOkieeman/ComfyUI-Soda-Prompt-Classifier/issues"
+
+[tool.comfy]
+DisplayName = "Soda Prompt Classifier"
+
+[tool.ruff]
+target-version = "py310"
+line-length = 100
