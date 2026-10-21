@@ -13,7 +13,7 @@ Documentation = "https://github.com/cOkieeman/ComfyUI-Soda-Prompt-Classifier#rea
 
 [tool.comfy]
 PublisherId = "cokieeman"
-DisplayName = "Soda Prompt Classifier"
+DisplayName = "Soda 提示词 SFW/NSFW 分类"
 
 [tool.ruff]
 target-version = "py310"

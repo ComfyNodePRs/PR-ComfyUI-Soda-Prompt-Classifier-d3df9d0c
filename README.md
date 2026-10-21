@@ -1,4 +1,4 @@
-# Soda 提示词分类（SFW/NSFW · 无模型）
+# Soda 提示词 SFW/NSFW 分类（无模型）
 
 根据正面提示词中的中英文关键词自动分类，仅使用 Python 标准库。不下载模型、不联网、不需要 pip 安装任何包，也不依赖 LogicUtils、WD14 或 ONNX Runtime。
 
