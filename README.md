@@ -14,7 +14,7 @@
 git clone https://github.com/cOkieeman/ComfyUI-Soda-Prompt-Classifier.git
 ```
 
-支持“Install via Git URL”的 ComfyUI-Manager 也可粘贴同一仓库地址安装，具体取决于其安全配置。本插件尚未发布到 Comfy Registry，因此暂不保证 Manager 搜索或“安装缺失节点”能够定位它。
+支持“Install via Git URL”的 ComfyUI-Manager 也可粘贴同一仓库地址安装，具体取决于其安全配置。Comfy Registry 节点 ID 为 `comfyui-soda-prompt-classifier`，发布者为 `cokieeman`；版本审核和索引完成前，Manager 搜索或“安装缺失节点”可能暂时无法定位它。
 
 `examples/提示词分类-示例.json` 是独立测试工作流，只需要本插件和 ComfyUI 自带的文字预览节点。加载后把提示词从普通人物描述改成 `nsfw`，即可观察分类及命中词变化，无需生成图片。
 
