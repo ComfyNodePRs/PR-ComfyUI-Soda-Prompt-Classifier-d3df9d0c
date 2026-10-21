@@ -12,6 +12,7 @@ Documentation = "https://github.com/cOkieeman/ComfyUI-Soda-Prompt-Classifier#rea
 "Bug Tracker" = "https://github.com/cOkieeman/ComfyUI-Soda-Prompt-Classifier/issues"
 
 [tool.comfy]
+PublisherId = "cokieeman"
 DisplayName = "Soda Prompt Classifier"
 
 [tool.ruff]
